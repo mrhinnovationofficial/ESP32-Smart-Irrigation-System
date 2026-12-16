@@ -59,7 +59,7 @@ Watch the complete project tutorial on our YouTube channel:
 
 **MRH Innovation**
 
-[Add your full YouTube video link here]
+[www.youtube.com/@mrh_innovation]
 
 ## ⚠️ Safety Note
 
